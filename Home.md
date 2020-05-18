@@ -1,1 +1,1 @@
-Welcome to the krane-server wiki!
+# Introduction to Krane
