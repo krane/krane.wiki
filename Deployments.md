@@ -23,7 +23,7 @@ To create a deployment you first need a template.
 }
 ```
 
-This template is identified by its name `node-app` and uses the `davidcasta/docker-to-node:latest` image which exposes a simple express app on port 8080. The port binding is as follows`80:8080`. The containers that this template spins up will use the following naming convention `{name}-{id}` where id is a uuid given to the container. Templates should use unique names to differentiate different deployment templates.
+This template is identified by its name `node-app` and uses the `davidcasta/docker-to-node:latest` image which exposes a simple express app on port 8080. The port binding is as follows`80:8080`. The containers that this template spins up will use the following naming convention `{name}-{id}` where id is a uuid given to the container.
 
 Running a template is equivalent to:
 ```bash
