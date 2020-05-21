@@ -17,9 +17,11 @@ To create a deployment you first need a template.
 ```json
 {
    "name": "node-app",
-   "image": "davidcasta/docker-to-node",
-   "container_port": "8080",
-   "host_port": "80"
+   "config": {
+      "image": "davidcasta/docker-to-node",
+      "container_port": "8080",
+      "host_port": "80"
+   }
 }
 ```
 
