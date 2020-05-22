@@ -1,4 +1,4 @@
-## Installing using docker
+## Using docker
 ```bash
 docker run --rm --name=krane \
     -v /var/run/docker.sock:/var/run/docker.sock \
