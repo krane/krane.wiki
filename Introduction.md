@@ -1,6 +1,8 @@
 # Introduction to Krane
 
-krane sits on an inexpensive cloud server of your choosing and manages you dockerized apps. The krane-cli provides the tools to communicate with a krane-server, authenticate, deploy apps, view and modify existing apps.
+Krane is an open-source project inspired by [now](https://vercel.com/), [exoframe](https://github.com/exoframejs/exoframe), [render](https://render.com/), [dokku](http://dokku.viewdocs.io/dokku/), to easily deploy dockerized apps to the cloud.
+
+It provides the framework that can be installed on an inexpensive linux server on any cloud. The [cli](https://github.com/biensupernice/krane-cli) is how you communicate to krane and manage your deployments.
 
 **Why:** Provide an open-source solution for deploying and managing containerized applications in an affordable, scalable, self-hosted way.
 
