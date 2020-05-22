@@ -6,3 +6,16 @@ docker run --rm --name=krane \
     -v ~/.krane:/root/.krane \
     -p 80:8080 krane --build
 ```
+
+## Creating authentication keys
+
+```
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com" -m 'PEM'
+
+-t type
+-b bytes
+-C comments
+-m key format
+```
+
+Now grab the contents of `key.pub` and add it to the `authorized_keys` on your server
