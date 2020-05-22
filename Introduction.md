@@ -1,4 +1,4 @@
-# Introduction to Krane
+# Krane
 
 Krane is an open-source project inspired by [now](https://vercel.com/), [exoframe](https://github.com/exoframejs/exoframe), [render](https://render.com/), [dokku](http://dokku.viewdocs.io/dokku/), to easily deploy dockerized apps to the cloud.
 
