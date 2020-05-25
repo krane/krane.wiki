@@ -1,7 +1,3 @@
-The krane server exposes an api you can use to make api calls
-
-You can also use [krane-cli](https://github.com/biensupernice/krane-cli) to communicate to a `krane-server`
-
 ## Endpoints
 
 | Methods     | Path                      | Auth |
