@@ -9,7 +9,6 @@ To create a deployment you first need a template.
 | name           | Name of the deployment                     |               | Yes      |
 | registry       | Docker registry                            | docker.io     | No       |
 | image          | Docker image name                          |               | Yes      |
-| tag            | Docker image tag                           | latest        | No       |
 | container_port | Port to expose to the host                 |               | No       |
 | host_port      | Port to map from the container to the host |               | No       |
 
