@@ -1,15 +1,16 @@
 ## Endpoints
 
-| Methods     | Path                      | Auth |
-| ----------- | ------------------------- | ---- |
-| POST        | /auth                     | No   |
-| GET         | /containers               | Yes  |
-| GET, POST   | /deployments              | Yes  |
-| POST        | /deployments/:name/run    | Yes  |
-| GET, DELETE | /deployments/:name        | Yes  |
-| ws          | /deployments/:name/events | No   |
-| GET         | /sessions                 | Yes  |
-| GET         | /login                    | No   |
+| Methods     | Path                            | Auth |
+| ----------- | ------------------------------- | ---- |
+| POST        | /auth                           | No   |
+| GET         | /containers                     | Yes  |
+| SSE         | /containers/:containerID/events | No   |
+| GET, POST   | /deployments                    | Yes  |
+| POST        | /deployments/:name/run          | Yes  |
+| GET, DELETE | /deployments/:name              | Yes  |
+| ws          | /deployments/:name/events       | No   |
+| GET         | /sessions                       | Yes  |
+| GET         | /login                          | No   |
 
 ---
 
@@ -212,6 +213,8 @@ Get a deployment by name. Returns the deployment template and the containers par
 
 This connection returns live events for a deployment with the following structure
 
+Example to listen to events: [gist](https://gist.github.com/david-castaneda/b5b2f05d3ea1080692f221fb423cd344)
+
 **Event**
 
 ```ts
@@ -293,6 +296,14 @@ Example response, as you can see data contains the docker representation of the 
   ]
 }
 ```
+
+---
+
+`SSE /container/:containeID/events`
+
+This route emit [server-sent-events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) for a container.
+
+Example html gist: [here](https://gist.github.com/david-castaneda/c6dd5f23c8c7fbdf792b478be78fcdd4)
 
 ---
 
