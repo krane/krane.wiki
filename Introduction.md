@@ -9,4 +9,5 @@ It provides the framework that can be installed on an inexpensive linux server o
 - [snow](https://github.com/snowjs/cli): Unmaintained, k8s, cheapest DO hosting $14
 - [render](https://render.com/): Not self-hosted, $7 per app, very mature
 - [dokku](http://dokku.viewdocs.io/dokku/): Mini Heroku, extensive setup, tons of functionality
-- [exoframe](https://github.com/exoframejs/exoframe): Maintained, easy to setup, runs on any server, does not use official docker client
+- [exoframe](https://github.com/exoframejs/exoframe): Maintained, easy to set up, runs on any server, does not use official docker client
+- [k3s](https://github.com/rancher/k3s):Production-ready lightweight k8s cluster, easy to set up, leverages the k8s ecosystem/tooling - kubectl, kubelet, components like pods/services/deployments, etc...
