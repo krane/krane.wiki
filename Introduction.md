@@ -1,8 +1,8 @@
-Krane is an open-source project inspired by [now](https://vercel.com/), [exoframe](https://github.com/exoframejs/exoframe), [render](https://render.com/), [dokku](http://dokku.viewdocs.io/dokku/), to easily deploy dockerized apps to the cloud.
+Krane is an open-source project inspired by [now](https://vercel.com/), [exoframe](https://github.com/exoframejs/exoframe), [render](https://render.com/), [dokku](http://dokku.viewdocs.io/dokku/), to easily deploy containerized services to the cloud.
 
-It provides the framework that can be installed on an inexpensive linux server on any cloud. The [cli](https://github.com/biensupernice/krane-cli) is how you communicate to krane and manage your deployments.
+Krane provides the framework that can be installed on an inexpensive linux server on any cloud. The [cli](https://github.com/biensupernice/krane-cli) is how you communicate to krane and manage your services.
 
-**Why:** Provide an open-source solution for deploying and managing containerized applications in an affordable, scalable, self-hosted way.
+**Why:** Provide an open-source solution for deploying and managing containerized applications in an affordable, self-hosted way.
 
 **Alternative solutions:**
 - [now](https://vercel.com/): No longer maintained, changed to Vercel.
