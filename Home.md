@@ -1,1 +1,1 @@
-> [docs.krane.sh](https://docs.krane.sh)
+> [docs.krane.sh](http://docs.krane.sh)
